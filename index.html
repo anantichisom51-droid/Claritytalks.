@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ClarityTalks — Don't Let the Internet Teach Your Child About Sex</title>
+<meta name="description" content="A scripted, word-for-word parent's guide to talking calmly with your child about sex, tech safety, and modern relationships. Instant PDF download.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream:#FAF6F0; --warm-white:#FFFCF8; --cream-mid:#F3EDE4;
+  --clay:#C4674A; --clay-light:#E8896D; --clay-pale:#F5D5C8; --clay-deep:#9E4532;
+  --sage:#7A9E8A; --sage-light:#B0CCBF; --sage-pale:#DFF0E8;
+  --charcoal:#231C19; --charcoal-mid:#4A3D38; --charcoal-soft:#75635B;
+  --gold:#C8943A; --gold-light:#E4B96A; --gold-pale:#F7E8C8;
+  --border:rgba(44,36,32,0.10); --border-dark:rgba(44,36,32,0.18);
+  --shadow-sm:0 2px 12px rgba(44,36,32,0.08);
+  --shadow-md:0 8px 40px rgba(44,36,32,0.12);
+  --shadow-lg:0 24px 80px rgba(44,36,32,0.18);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--charcoal);font-family:'DM Sans',sans-serif;font-weight:400;line-height:1.65;overflow-x:hidden}
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");pointer-events:none;z-index:9999}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(35,28,25,0.95);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,252,248,0.08);padding:0 52px;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav-brand{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--warm-white);text-decoration:none}
+.nav-brand em{font-style:italic;color:var(--clay-light)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:14px;color:rgba(255,252,248,0.5);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--warm-white)}
+.nav-cta{display:inline-flex;align-items:center;gap:6px;background:var(--clay);color:var(--warm-white) !important;font-size:13px;font-weight:600;padding:10px 22px;border-radius:100px;text-decoration:none !important;transition:background .2s,transform .15s;white-space:nowrap}
+.nav-cta:hover{background:var(--clay-deep);transform:translateY(-1px)}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:55% 45%;min-height:calc(100vh - 100px);position:relative;overflow:hidden}
+.hero-left{background:var(--charcoal);padding:84px 72px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.hero-left::before{content:'';position:absolute;top:-160px;left:-100px;width:550px;height:550px;border-radius:50%;background:radial-gradient(circle,rgba(196,103,74,.16) 0%,transparent 68%);pointer-events:none}
+.hero-left::after{content:'';position:absolute;bottom:-80px;right:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(122,158,138,.10) 0%,transparent 68%);pointer-events:none}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--clay-light);margin-bottom:32px;animation:fadeUp .7s ease both}
+.hero-eyebrow::before{content:'';width:30px;height:1px;background:var(--clay-light);flex-shrink:0}
+.hero-headline{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,4.2vw,62px);font-weight:700;line-height:1.07;color:var(--warm-white);margin-bottom:28px;animation:fadeUp .7s .1s ease both}
+.hero-headline em{font-style:italic;color:var(--clay-light)}
+.hero-desc{font-size:16px;line-height:1.75;color:rgba(255,252,248,.62);max-width:440px;margin-bottom:20px;animation:fadeUp .7s .18s ease both}
+@media(max-width:600px){
+  .features-grid{grid-template-columns:1fr}
+  .price-display{flex-direction:column;gap:10px;align-items:center}
+  .price-arrow{transform:rotate(90deg)}
+  .promo-bar{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="#" class="nav-brand">Clarity<em>Talks</em></a>
+  <ul class="nav-links">
+    <li><a href="#about">The Problem</a></li>
+    <li><a href="#inside">What's Inside</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+  </ul>
+  <a href="https://claritytalks.gumroad.com/l/xbwiaf" target="_blank" rel="noopener" class="nav-cta">
+    Get the Guide →
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">For parents of children ages 8–16</div>
+    <h1 class="hero-headline">
+      Don't Let the<br>
+      Internet <em>Teach</em><br>
+      Your Child<br>
+      About Sex.
+    </h1>
+    <p class="hero-desc">
+      A scripted, word-for-word guide that helps you talk calmly and confidently about tech, safety, and modern relationships. Even if you have no idea where to start.
+    </p>
+    
+    <div class="hero-cta-group">
+      <a href="https://claritytalks.gumroad.com/l/xbwiaf" target="_blank" rel="noopener" class="btn-primary">
+        Get Instant Access <span class="btn-arrow">→</span>
+      </a>
+      <div class="hero-meta">
+        <div class="hero-meta-item">🔒 Secure checkout</div>
+        <div class="hero-meta-item"><span class="meta-dot"></span></div>
+        <div class="hero-meta-item">📄 Instant PDF download</div>
+        <div class="hero-meta-item"><span class="meta-dot"></span></div>
+        <div class="hero-meta-item">📱 Read anywhere</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img
+      class="hero-right-img"
+      src="https://i.ibb.co/sJDRmYpS/hero-image.jpg"
+      alt="Parent and child having a meaningful, connected conversation"
+      onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=800&q=80';"
+    />
+    <div class="hero-right-overlay"></div>
+    <div class="hero-book-float">
+      <div class="book-spine-bar"></div>
+      <img
+        class="book-cover-img"
+        src="https://i.imgur.com/yVYjBz4.jpeg"
+        alt="ClarityTalks Scripted Parent Guide — Book Cover"
+        onerror="this.closest('.hero-book-float').style.display='none'"
+      />
+      <div class="book-pill">
+        <span class="pill-stars">★★★★★</span>
+        <span class="pill-text">Verified reviews</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF BAR -->
+<div class="proof-bar">
+  <div class="proof-item"><span class="proof-icon">⭐</span><span><strong>5-star</strong> rated by parents</span></div>
+  <div class="proof-div"></div>
+  <div class="proof-item"><span class="proof-icon">📄</span><span><strong>Instant</strong> PDF delivery</span></div>
+  <div class="proof-div"></div>
+  <div class="proof-item"><span class="proof-icon">🗣️</span><span><strong>Word-for-word</strong> scripts included</span></div>
+  <div class="proof-div"></div>
+  <div class="proof-item"><span class="proof-icon">👨‍👩‍👧</span><span>Ages <strong>8 to 16</strong> covered</span></div>
+  <div class="proof-div"></div>
+  <div class="proof-item"><span class="proof-icon">🔒</span><span>One-time payment · <strong>Lifetime access</strong></span></div>
+</div>
+
+<!-- PAIN SECTION -->
+<section class="pain-section" id="about">
+  <div class="sw">
+    <div class="section-label">The reality every parent faces</div>
+    <h2 class="section-headline">
+      Most parents know they <em>should</em> have the talk.<br>
+      Almost none feel ready to.
+    </h2>
+    <div class="pain-grid">
+      <ul class="pain-list">
+        <li class="pain-item reveal">
+          <div class="pain-x">✗</div>
+          <div class="pain-text">You freeze up the moment it comes up, not because you don't care, but because you don't have the right words. So you say nothing, and the internet fills the silence.</div>
+        </li>
+        <li class="pain-item reveal rd1">
+          <div class="pain-x">✗</div>
+          <div class="pain-text">You're scared of saying too much, or too little, or getting it wrong in a way that scars them. So you keep waiting for the "right moment" that never comes.</div>
+        </li>
+        <li class="pain-item reveal rd2">
+          <div class="pain-x">✗</div>
+          <div class="pain-text">Your child is already being exposed online to content you didn't choose and can't undo. Every day you wait, something else fills the gap you were meant to fill.</div>
+        </li>
+        <li class="pain-item reveal rd3">
+          <div class="pain-x">✗</div>
+          <div class="pain-text">You want to be the trusted adult they turn to. But you don't know how to open that door without it becoming awkward or something they'll never let you forget.</div>
+        </li>
+      </ul>
+      <div class="reveal rd1">
+        <div class="stat-card">
+          <div class="stat-num">73%</div>
+          <div class="stat-desc">of children are exposed to online pornography before age 13. The vast majority of it is accidental, with no prior conversation from a trusted adult.</div>
+          <div class="stat-rule"></div>
+          <div class="stat-pull">"Children will get this information somewhere. The only question is whether it comes from you, or from the internet."</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section" id="inside">
+  <div class="sw">
+    <div class="features-intro">
+      <div>
+        <div class="section-label">What's inside the guide</div>
+        <h2 class="section-headline">Everything you need to have the<br>conversation — <em>with confidence.</em></h2>
+      </div>
+      <p class="section-sub" style="max-width:340px">No clinical language. No awkward diagrams. Just clear, warm, practical guidance you can use tonight.</p>
+    </div>
+    <div class="features-grid reveal">
+      <div class="feature-card">
+        <div class="feature-icon">🗣️</div>
+        <div class="feature-title">Word-for-Word Scripts</div>
+        <div class="feature-desc">Exactly what to say: opening lines, follow-ups, and how to respond when they go quiet. No blanking out. No winging it.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📱</div>
+        <div class="feature-title">Tech & Online Safety</div>
+        <div class="feature-desc">How to talk about pornography exposure, sexting, digital boundaries, and online predators in language your child can actually absorb and retain.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💑</div>
+        <div class="feature-title">Modern Relationships</div>
+        <div class="feature-desc">Scripts for navigating consent, identity, healthy vs. unhealthy relationships, and the social pressures kids face today that didn't exist a decade ago.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎂</div>
+        <div class="feature-title">Age-by-Age Guidance</div>
+        <div class="feature-desc">Clear frameworks for what to cover at 8, 10, 12, and 14+ so you say the right things at the right developmental stage, never too early or too late.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌡️</div>
+        <div class="feature-title">Handle Awkward Moments</div>
+        <div class="feature-desc">What to do when your child shuts down, gets embarrassed, or asks something that completely catches you off guard. You'll be ready for all of it.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌿</div>
+        <div class="feature-title">Calm, Grounded Tone</div>
+        <div class="feature-desc">Written to help you feel warm and trusted — not like a textbook. Your child will come back to you for more conversations because of how this one feels.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / AUTHOR -->
+<section class="author-section">
+  <div class="sw">
+    <div class="author-grid">
+      <div class="author-img-wrap reveal">
+        <img
+          class="author-photo"
+          src="https://i.ibb.co/sJDRmYpS/hero-image.jpg"
+          alt="ClarityTalks - Helping parents have meaningful conversations"
+          onerror="this.style.background='linear-gradient(135deg,#FAF6F0,#F3EDE4)'"
+        />
+        <div class="author-accent1"></div>
+        <div class="author-accent2"></div>
+      </div>
+      <div class="reveal rd1">
+        <div class="section-label">About ClarityTalks</div>
+        <blockquote class="author-quote">
+          "I wrote this because I watched so many good parents, including myself, freeze up at the most important moment."
+        </blockquote>
+        <p class="author-body">ClarityTalks was created to give parents the words they wish they already had. We believe that one calm, connected conversation between a parent and child is worth a thousand internet searches.</p>
+        <p class="author-body">This guide was developed with input from child development professionals, family therapists, and most importantly, real parents who have been exactly where you are: knowing they need to talk, but not knowing how to begin.</p>
+        <div>
+          <div class="author-name">ClarityTalks</div>
+          <div class="author-title">Empowering parents to have the conversations that matter</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section" id="reviews">
+  <div class="sw">
+    <div class="testi-header">
+      <div>
+        <div class="section-label">What parents are saying</div>
+        <h2 class="section-headline">Real parents. <em>Real conversations</em><br>finally happening.</h2>
+      </div>
+      <div class="testi-agg">
+        <div class="testi-agg-score">5.0</div>
+        <div>
+          <div class="testi-agg-stars">★★★★★</div>
+          <div class="testi-agg-label">From verified buyers</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card featured reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"I've been putting this off for two years. With this guide I finally sat down with my 10-year-old and it went so much better than I expected. I actually cried after because it was so calm and natural. I can't believe I almost missed this window."</div>
+        <div class="testi-author">
+          <div class="testi-avatar av-a">M</div>
+          <div><div class="testi-name">Michelle R.</div><div class="testi-role">Mom of 2, Verified buyer</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal rd1">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"As a dad I always assumed my wife would handle this. But I used the scripts and had a real conversation with my 13-year-old son. It felt natural. He actually opened up to me. That's never happened before."</div>
+        <div class="testi-author">
+          <div class="testi-avatar av-b">D</div>
+          <div><div class="testi-name">David T.</div><div class="testi-role">Father of a teenager, Verified buyer</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal rd2">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Worth every penny. I was terrified of getting it wrong. This gave me the exact words AND the mindset to stay calm. My daughter actually thanked me for talking to her. That alone made it worth it."</div>
+        <div class="testi-author">
+          <div class="testi-avatar av-c">S</div>
+          <div><div class="testi-name">Sara L.</div><div class="testi-role">Single mom, Verified buyer</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"I'm a grandparent raising my 9-year-old granddaughter. I had no idea how to approach these topics. This guide bridged the gap beautifully. Clear, kind, and completely practical."</div>
+        <div class="testi-author">
+          <div class="testi-avatar av-d">P</div>
+          <div><div class="testi-name">Patricia W.</div><div class="testi-role">Grandparent and guardian, Verified buyer</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal rd1">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"My husband and I read it together first, then each had our own conversations. Having a script meant neither of us froze. Genuinely one of the best parenting resources I've found."</div>
+        <div class="testi-author">
+          <div class="testi-avatar av-e">J</div>
+          <div><div class="testi-name">Jamie & Mark O.</div><div class="testi-role">Co-parents, Verified buyers</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal rd2">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Downloaded it at 9pm and had the conversation with my 11-year-old by 10pm. He asked great questions. We're closer because of it. I never thought I'd be the kind of parent who does this, but now I'm so glad I did."</div>
+        <div class="testi-author">
+          <div class="testi-avatar av-a">K</div>
+          <div><div class="testi-name">Kevin H.</div><div class="testi-role">Father of 3, Verified buyer</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO IS THIS FOR -->
+<section class="audience-section">
+  <div class="sw">
+    <div class="section-label">Is this right for you?</div>
+    <h2 class="section-headline">Made for parents who care deeply<br>and want to <em>get this right.</em></h2>
+    <div class="audience-grid">
+      <div class="aud-col reveal">
+        <div class="aud-col-head yes">✓ &nbsp; This IS for you if…</div>
+        <div class="aud-col-body">
+          <div class="aud-item"><div class="aud-marker yes">✓</div>You have a child between 8–16 and the conversation hasn't happened yet</div>
+          <div class="aud-item"><div class="aud-marker yes">✓</div>You want to be your child's trusted source before the internet gets there first</div>
+          <div class="aud-item"><div class="aud-marker yes">✓</div>You feel uncomfortable but know this conversation matters more than your comfort</div>
+          <div class="aud-item"><div class="aud-marker yes">✓</div>You want language that's age-appropriate, calm, and won't traumatize either of you</div>
+          <div class="aud-item"><div class="aud-marker yes">✓</div>You're a single parent, co-parent, grandparent, or guardian stepping up</div>
+        </div>
+      </div>
+      <div class="aud-col reveal rd1">
+        <div class="aud-col-head no">✗ &nbsp; This is NOT for you if…</div>
+        <div class="aud-col-body">
+          <div class="aud-item"><div class="aud-marker no">✗</div>You're looking for a clinical textbook with medical diagrams and terminology lists</div>
+          <div class="aud-item"><div class="aud-marker no">✗</div>You believe it's solely the school's job, not a parent's conversation to have</div>
+          <div class="aud-item"><div class="aud-marker no">✗</div>Your children are all adults and these conversations are long in the past</div>
+          <div class="aud-item"><div class="aud-marker no">✗</div>You're not willing to feel any discomfort — even with a full script in hand</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="pricing">
+  <div class="sw">
+    <div class="pricing-center">
+      <div class="section-label">Get the guide today</div>
+      <h2 class="section-headline">One conversation can<br><em>change everything.</em></h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Download instantly and start tonight. The scripts are ready — all you need to bring is five minutes and a little courage.</p>
+    </div>
+    <div class="pricing-card reveal">
+      <div class="pricing-top">
+        <div class="pricing-eyebrow">Instant Digital Download</div>
+        <div class="pricing-title">Don't Let the Internet Teach<br>Your Child About Sex</div>
+        <div class="price-display">
+          <div class="price-was">
+            <div class="price-was-label">Regular price</div>
+            <div class="price-was-amount">$27</div>
+          </div>
+          <div class="price-arrow">→</div>
+          <div class="price-now">
+            <div class="price-now-label">Today's price</div>
+            <div class="price-now-amount">
+              <span class="price-currency">$</span>
+              <span class="price-value">22</span>
+            </div>
+          </div>
+        </div>
+        <div class="price-note">One-time payment • No subscription • Instant PDF delivery</div>
+        <div class="price-note" style="color: var(--gold-light); margin-top: 8px; margin-bottom: 32px;">
+          Use code <strong style="letter-spacing: 0.1em;">CLARITY10</strong> at checkout for this price
+        </div>
+        <ul class="pricing-features">
+          <li class="pf-item"><div class="pf-check">✓</div>Complete scripted conversation guide (PDF — works on any device)</li>
+          <li class="pf-item"><div class="pf-check">✓</div>Age-specific scripts for children ages 8, 10, 12 and 14+</li>
+          <li class="pf-item"><div class="pf-check">✓</div>Online tech, safety & modern relationships sections</li>
+          <li class="pf-item"><div class="pf-check">✓</div>Handling awkward moments & unexpected questions</li>
+          <li class="pf-item"><div class="pf-check">✓</div>Printable conversation starter cards</li>
+          <li class="pf-item"><div class="pf-check">✓</div>Lifetime access — including all future updates, free</li>
+        </ul>
+      </div>
+      <div class="pricing-bottom">
+        <a href="https://claritytalks.gumroad.com/l/xbwiaf" target="_blank" rel="noopener" class="btn-cta-large">
+          Get Instant Access →
+        </a>
+        <div class="pricing-guarantee">🔒 Secure checkout via Gumroad • Instant PDF after payment • Read on any device</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL STRIP -->
+<section class="final-strip">
+  <h2 class="final-headline">Your child needs you to go first.<br>This guide gives you the words to do it.</h2>
+  <p class="final-sub">
+    Instant download • Start the conversation tonight
+  </p>
+  <a href="https://claritytalks.gumroad.com/l/xbwiaf" target="_blank" rel="noopener" class="btn-white">
+    Download the Guide →
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-brand">Clarity<em>Talks</em></div>
+  <div class="footer-copy">
+    © 2025 ClarityTalks. Helping parents start the conversations that matter.<br>
+    <a href="https://claritytalks.gumroad.com/l/xbwiaf" target="_blank" rel="noopener" class="footer-link">Get the Guide</a>
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      io.unobserve(e.target);
+    }
+  });
+},{threshold:0.10,rootMargin:'0px 0px -40px 0px'});
+reveals.forEach(el => io.observe(el));
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}
+  });
+});
+</script>
+
+</body>
+</html>
+
